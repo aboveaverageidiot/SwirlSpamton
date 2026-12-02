@@ -5,7 +5,11 @@
     <title>Caesar's Shop</title>
   <link rel="icon" type="image/x-icon" href="Undertale_SOUL.jpg">
 	<link rel="stylesheet" href="./style.css" />
-  
+  <script>
+    var x = document.getElementById("audio");
+    x.autoplay = true;
+    x.load();
+  </script>
     <title>404- Page not found!</title>
 	<link rel="stylesheet" href="./sprcool.css" />
 </head>
@@ -18,6 +22,7 @@
     a:hover{
       color: #d5d5d5;
     }
+    
   </style>
 
 
@@ -33,6 +38,13 @@
 		<a href="index.html"><b>Go Home?</b></a><br>
     </div>
 </div>
+
+
+<audio id="audio" controls>
+  <source src="Dialtone 4.mp3" type="audio/ogg">
+  <source src="Dialtone 4.mp3" type="audio/mpeg">
+  Your browser does not support the audio tag.
+</audio>
 
 </body>
 </html>
